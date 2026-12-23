@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Europe 2027 | Itinerary planner</title>
+<style>
+:root{--ink:#172b38;--muted:#62727d;--blue:#255b70;--blue2:#e1edf0;--line:#dce3e5;--paper:#fff;--bg:#f4f6f4;--green:#25735b;--amber:#9a651a;--red:#a84431;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:15px}*{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}button,select,input{font:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #439fbc;outline-offset:3px}header{background:#172f3e;color:white;padding:33px max(24px,calc((100% - 1240px)/2));border-bottom:5px solid #85b3ac}header h1{font-size:clamp(28px,4vw,44px);letter-spacing:-1.4px;font-weight:650;line-height:1.15}header p{margin-top:7px;color:#c3d7df;font-size:14px}.headerline{display:flex;justify-content:space-between;align-items:end;gap:20px}.headerline small{font-size:12px;font-weight:600;color:#c7e4de;text-align:right;line-height:1.5}main{max-width:1280px;margin:auto;padding:24px 20px 56px}.layout{display:grid;grid-template-columns:325px minmax(0,1fr);gap:24px;align-items:start}.panel,.sheet,.metrics>div{background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px #172f3e0b}.panel{padding:19px;position:sticky;top:10px}.eyebrow{font-size:11px;letter-spacing:.07em;color:var(--muted);text-transform:uppercase;font-weight:700}.panel h2{font-size:19px;margin:0 0 4px}.field{margin-top:15px}.field label,.field legend{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field small{display:block;font-size:12px;color:var(--muted);margin-top:5px;line-height:1.42}.choice{width:100%;border:1px solid #cbd6d9;border-radius:8px;background:#fff;padding:9px;color:var(--ink)}.choice:disabled{background:#f3f5f5;color:#78858c;cursor:not-allowed}.ending{display:grid;gap:7px;margin-top:10px}.ending button{padding:11px 12px;text-align:left;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);display:block}.ending button strong{font-size:14px;display:block}.ending button span{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.4}.ending button.active{border-color:#337f8c;background:#e9f4f2;box-shadow:inset 4px 0 #337f8c}.toggle{display:flex;align-items:center;gap:9px;padding:10px 0}.toggle input{width:19px;height:19px;accent-color:#255b70}.toggle label{margin:0}.divider{height:1px;background:var(--line);margin:16px 0}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.btn{border:1px solid #aebdc2;border-radius:7px;background:#fff;color:var(--blue);padding:9px 12px;font-weight:650}.btn.primary{background:#255b70;color:#fff;border-color:#255b70}.btn:disabled{opacity:.45;cursor:not-allowed}.btn:hover:not(:disabled){filter:brightness(.96)}.small{font-size:12px;color:var(--muted);line-height:1.4}.sheet{padding:20px;min-width:0}.heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:14px}.heading h2{font-size:24px;letter-spacing:-.5px}.heading p{margin-top:5px;color:var(--muted);font-size:13px;line-height:1.45}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:14px}.metrics>div{padding:12px}.metrics b{font-size:24px;color:var(--ink);display:block;font-variant-numeric:tabular-nums}.metrics span{font-size:11px;color:var(--muted)}.notice{font-size:13px;padding:12px 14px;background:#eef5f2;border:1px solid #d0e1d9;border-radius:9px;margin:12px 0;line-height:1.48}.notice.warn{background:#fff3ed;border-color:#e8bbb0;color:#7c3528}.notice ul{margin:7px 0 0;padding-left:18px}.route-strip{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:16px 0 20px}.route-strip span{border-radius:5px;background:#eef2f3;padding:5px 8px;font-size:12px;font-weight:600}.route-strip i{font-size:12px;color:#85939a;font-style:normal}.section-label{font-size:14px;font-weight:700;margin:18px 0 8px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;table-layout:fixed}th{background:#edf2f3;color:#304b58;font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:10px;vertical-align:top}td{border-top:1px solid #e2e8e9;vertical-align:top;padding:10px;overflow-wrap:anywhere;line-height:1.4}td.date{font-weight:700;width:83px;color:#234f60}td.date small{font-weight:400;color:var(--muted);font-size:11px;display:block}td strong{display:block;font-size:14px;color:var(--ink);margin-bottom:4px}td .sub{font-size:11px;color:#63737d;display:block;margin-bottom:3px}td .mode{display:inline-block;font-size:10px;border-radius:4px;padding:2px 5px;background:#e7eff2;color:#385765;font-weight:650;margin-bottom:5px}.daytrip .mode{background:#f7eee1;color:#805d32}.sleep{font-weight:600;color:#314d5a}.linkrow{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}.linkrow a{font-size:11px;text-decoration:none;color:#245e77;background:#edf3f5;border:1px solid #d6e2e6;padding:3px 5px;border-radius:4px}.mobile-label{display:none}.research{margin-top:20px}.research summary{font-weight:700;cursor:pointer;color:#264d61}.source-list{columns:2;padding-left:20px;font-size:12px;line-height:1.6}.source-list li{break-inside:avoid;margin-bottom:5px}.source-list a{color:#275d76}.footnote{font-size:12px;margin-top:16px;color:var(--muted);line-height:1.5}.presetbar{display:flex;gap:8px;margin-bottom:15px;align-items:center}.presetbar label{font-size:12px;font-weight:700;white-space:nowrap}.presetbar select{min-width:0;flex:1}.preserve{font-size:12px;color:var(--muted);line-height:1.5;margin:9px 0 0}.phase{background:#e9f0ed!important;color:#365a4f;font-size:11px;font-weight:700;letter-spacing:.04em;padding:7px 10px;text-transform:uppercase}#budgetLabel{font-size:13px;font-weight:700;color:var(--green);margin:12px 0 0}.budgetbar{height:7px;background:#e7eded;border-radius:20px;overflow:hidden;margin-top:7px}.budgetbar>div{height:100%;background:#46836f;transition:width .2s}.sources-note{font-size:12px;color:var(--muted);margin-top:7px}.empty{padding:30px;text-align:center;color:#7c3528}.hide{display:none!important}
+@media(max-width:960px){.layout{grid-template-columns:280px minmax(0,1fr);gap:14px}.panel{padding:15px}.sheet{padding:14px}.metrics{grid-template-columns:repeat(2,1fr)}.source-list{columns:1}}
+@media(max-width:720px){main{padding:13px 10px 36px}.headerline{display:block}.headerline small{display:block;text-align:left;margin-top:10px}header{padding:24px 16px}.layout{display:block}.panel{position:static;padding:15px;margin-bottom:14px}.heading{display:block}.heading h2{font-size:21px}.sheet{padding:13px}.metrics{gap:7px}.metrics>div{padding:10px}.metrics b{font-size:22px}.tablewrap{overflow:visible;border:0}table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border:1px solid var(--line);border-radius:8px;padding:7px 11px;margin-bottom:8px;background:white}td{padding:4px 0;border:0}td.date{display:flex;align-items:center;gap:8px;font-size:14px;padding-bottom:4px;border-bottom:1px solid #e8eeef}td.date small{display:inline}td strong{font-size:15px}.mobile-label{display:inline;font-size:11px;color:var(--muted);margin-right:5px}td .mode{margin-top:1px}td .sub{display:inline;margin-right:5px}.phase{background:#e9f0ed!important;margin:13px 0 8px;border:0}.phase td{padding:0}.route-strip{gap:4px}.presetbar label{white-space:normal}.actions .btn{flex:1}.source-list{columns:1}}
+ .advice{margin:14px 0 20px}.advice-lead{background:#f4f8f5;border:1px solid #cbded4;border-radius:10px;padding:14px;line-height:1.5;font-size:13px}.advice-lead h3{font-size:16px;margin-bottom:6px}.advice-lead p+p{margin-top:7px}.guide-section{border:1px solid var(--line);border-radius:9px;margin:8px 0;overflow:hidden}.guide-section>summary{padding:11px 13px;font-weight:700;font-size:13px;background:#f3f6f6;color:#264d61;cursor:pointer}.guide-body{padding:12px}.guide-note{font-size:13px;color:#415764;line-height:1.55;margin-bottom:12px}.guide-note a,.guide-card a{color:#255b70}.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.guide-card{border:1px solid #dce5e6;padding:12px;border-radius:8px;font-size:13px;line-height:1.5}.guide-card.best{border:1px solid #8cbbad;background:#f5faf7}.guide-card h3{font-size:15px;margin-bottom:5px}.guide-card p{margin:6px 0}.guide-card .duration{font-weight:700;color:#255b70;font-size:12px}.guide-card .plus{color:#25735b}.guide-card .minus{color:#965b28}.guide-card .fit{border-top:1px solid #e0e5e4;padding-top:6px}.guide-card button{margin-top:6px;font-size:12px;padding:6px 8px}.advice .quick-picks{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.quick-picks .btn{font-size:12px}.advice-lead a{color:#255b70}.guide-card small{font-size:11px;color:var(--muted)}@media(max-width:820px){.guide-grid{grid-template-columns:1fr}}
+@media print{.advice{display:none!important}header{background:white;color:#172b38;border-bottom:2px solid #172b38;padding:12px 0}header p,header small{color:#526773!important}main{padding:0}.layout{display:block}.panel,.actions,.presetbar,.research,.linkrow,.footnote{display:none!important}.sheet{border:0;box-shadow:none;padding:0}.metrics>div{box-shadow:none}.tablewrap{overflow:visible}table{font-size:10px}td,th{padding:5px}tr{break-inside:avoid}.route-strip{margin:7px 0}body{background:white}}
+</style></head><body>
+<header><div class="headerline"><div><h1>Europe 2027</h1><p>Interactive itinerary · May 25 – June 17, 2027</p></div><small>22 nights in Europe<br>London arrival · Athens departure</small></div></header>
+<main><div class="layout">
+<aside class="panel" aria-label="Itinerary choices"><h2>Customize your trip</h2><p class="small">All three permanent routes protect the major cities.</p>
+<div id="endingButtons" class="ending"></div>
+<div class="field"><label for="north">Paris → Munich</label><select id="north" class="choice"></select><small id="northDesc"></small></div>
+<div class="field"><label for="central">Central Europe → Venice</label><select id="central" class="choice"></select><small id="centralDesc"></small></div>
+<div class="field"><div class="toggle"><input type="checkbox" id="prague"><label for="prague">Add Prague, keep Munich</label></div><small id="pragueDesc">Expanded option only. Adds 1 day via Zürich or 2 via Amsterdam/Luxembourg.</small></div>
+<div id="expandedControls"><div class="divider"></div><h3 style="font-size:15px">Expanded Italy & Greece</h3>
+<div class="field"><div class="toggle"><input type="checkbox" id="skipVersailles"><label for="skipVersailles">Trade Versailles for one extra day</label></div><small>Optional: depart Paris one day earlier, keeping both full Paris days. Frees a fourth flexible day; original endings are unchanged.</small></div>
+<div class="field"><div class="toggle"><input type="checkbox" id="florence"><label for="florence">Extra full day in Florence (+1 day)</label></div><small>Two Florence nights; time for art, architecture and an unhurried evening.</small></div>
+<div class="field"><label for="cinque">Liguria before Rome</label><select id="cinque" class="choice"></select></div>
+<div class="field"><label for="south">Southern Italy after Rome</label><select id="south" class="choice"></select></div>
+<div class="field"><label for="greece">Greek exploration</label><select id="greece" class="choice"></select></div>
+<div id="budgetLabel"></div><div class="budgetbar"><div id="budgetFill"></div></div><p class="preserve" id="budgetHelp">Two full days each in Paris, Venice, Rome and Athens stay protected.</p></div>
+<div class="actions"><button id="reset" class="btn">Reset</button><button id="export" class="btn primary">Export CSV</button><button id="print" class="btn">Print</button></div><p class="small" style="margin-top:9px">CSV has planning columns for lodging, quotes and booking notes. Costs remain blank for actual research.</p>
+</aside>
+<section class="sheet"><div class="presetbar"><label for="preset">Suggested itinerary</label><select id="preset" class="choice"></select></div>
+<div class="heading"><div><h2 id="planTitle"></h2><p id="planDesc"></p></div></div>
+<div class="metrics" id="metrics"></div><div id="notice"></div><div id="route" class="route-strip"></div>
+<div class="advice" aria-label="Trip recommendations and destination comparisons">
+  <div class="advice-lead">
+    <h3>My recommendation for you</h3>
+    <p><strong>Keep the classic Innsbruck stopover.</strong> It gives you a real Austrian experience, dramatic Alpine scenery and the rail journey over the Brenner Pass without using a flexible day. For the three original endings, I still favor the Balkans if the flights and border excursion work; Istanbul is the strongest single-city cultural contrast. The expanded option is the most relaxed if you choose fewer extras.</p>
+    <p><strong>Current favorite expanded route:</strong> a full Florence day, one night in the Cinque Terre, and an Aegina or Hydra day trip from Athens. This adds Renaissance heritage, a dramatic stretch of Italian coastline and Greek island life without a lengthy island transfer. Aegina has a slight edge for your interests: ancient archaeology, a working harbor, pistachios and shorter ferries. Keep Pompeii and the other options available.</p>
+    <p><strong>Possibly the sweet spot:</strong> trade Versailles for a fourth flexible day, giving you two nights in Florence, two nights in the Cinque Terre, and a Greek island day trip, while still protecting two full Paris days. This option puts Florence's full day on a Monday, so schedule the Uffizi or Accademia during Sunday arrival or Tuesday morning rather than assuming they are open Monday. Versailles remains in the default.</p>
+    <div class="quick-picks"><button class="btn" data-preset="22">Florence + Cinque Terre + Aegina</button><button class="btn" data-preset="12">Florence + Cinque Terre + Hydra</button><button class="btn" data-preset="25">Versailles swap: 2 coastal nights + Aegina</button><button class="btn" data-preset="26">Versailles swap: 2 coastal nights + Hydra</button></div>
+  </div>
+  <details class="guide-section" open>
+    <summary>Preferred expanded itineraries — compare the trade-offs</summary>
+    <div class="guide-body">
+      <p class="guide-note">All of these use the classic Innsbruck stopover, preserve two full Venice, Rome and Athens days, and use Aegina/Hydra as Athens-based excursions. Click a choice to load the complete itinerary.</p>
+      <div class="guide-grid">
+        <div class="guide-card best"><h3>1. Florence + Cinque Terre + Aegina</h3><p class="duration">2 Florence nights · 1 coastal night · 1 Greek day trip · Versailles retained</p><p>Best overall cultural balance. Aegina adds ancient Greek history and harbor life. Cinque Terre is a brief coastal sampler rather than a full hiking day.</p><button class="btn" data-preset="22">Load itinerary</button></div>
+        <div class="guide-card"><h3>2. Florence + Cinque Terre + Hydra</h3><p class="duration">2 Florence nights · 1 coastal night · 1 Greek day trip · Versailles retained</p><p>Same schedule, with Hydra's car-free village, historic harbor and coastal walks instead of Aegina's archaeological sites.</p><button class="btn" data-preset="12">Load itinerary</button></div>
+        <div class="guide-card"><h3>3. More Cinque Terre + Aegina</h3><p class="duration">1 Florence night · 2 coastal nights · 1 Greek day trip · Versailles retained</p><p>Best if hiking and coastal scenery outweigh Renaissance museums. Florence remains a compact visit.</p><button class="btn" data-preset="23">Load itinerary</button></div>
+        <div class="guide-card"><h3>4. More Cinque Terre + Hydra</h3><p class="duration">1 Florence night · 2 coastal nights · 1 Greek day trip · Versailles retained</p><p>Two distinctive coastal experiences without using extra nights in Greece.</p><button class="btn" data-preset="13">Load itinerary</button></div>
+        <div class="guide-card"><h3>5. Full Florence + full Cinque Terre</h3><p class="duration">2 Florence nights · 2 coastal nights · Athens only · Versailles retained</p><p>Best Italy-focused route, with all three flexible days allocated to Italy. No island trip.</p><button class="btn" data-preset="24">Load itinerary</button></div>
+        <div class="guide-card best"><h3>Optional Versailles trade-off</h3><p class="duration">2 Florence nights · 2 coastal nights · Aegina/Hydra · 2 full Paris days</p><p>Spend one fewer day in France to gain the complete coastal experience without losing Florence or the island. Monday Florence museum closures are a planning consideration.</p><button class="btn" data-preset="25">Aegina version</button> <button class="btn" data-preset="26">Hydra version</button></div>
+      </div>
+      <p class="guide-note" style="margin:12px 0 0"><strong>Other finalists retained:</strong> <button class="btn" data-preset="2">Florence + Pompeii + Hydra</button> <button class="btn" data-preset="8">Vienna + Bratislava + Florence</button> <button class="btn" data-preset="10">Salzburg + Ljubljana + Florence</button> <button class="btn" data-preset="29">Prague + Florence + Aegina</button>. The original Balkans and Istanbul endings remain separate and unchanged.</p>
+    </div>
+  </details>
+  <details class="guide-section">
+    <summary>Central Europe — my ranking, appropriate time &amp; Rick Steves</summary>
+    <div class="guide-body">
+      <p class="guide-note">I would rank the three Central Europe routes as <strong>Innsbruck → Vienna/Bratislava → Salzburg/Ljubljana</strong>, though the latter two are close. Rick Steves' <a href="https://www.ricksteves.com/europe/austria/itinerary" target="_blank" rel="noopener">Austria itinerary</a> prioritizes Vienna and Salzburg before Innsbruck on a dedicated Austria holiday. For your cross-European route, geography changes that ranking: Innsbruck is already on the way to Venice. Only the expanded ending can use the two longer alternatives.</p>
+      <div class="guide-grid">
+        <div class="guide-card best"><h3>1. Innsbruck stopover</h3><p class="duration">+0 days · 4 hours here; 1–2 nights ideally</p><p><b class="plus">Pros:</b> Most efficient. Alpine scenery, Golden Roof, medieval lanes, Inn River and a Tyrolean lunch. The Brenner rail route is scenic. Mountain setting is more immediate than in Zürich.</p><p><b class="minus">Cons:</b> Little time for a museum or Nordkette. Don't attempt a summit visit if it jeopardizes your onward train.</p><p class="fit"><b>My take:</b> Best fit for the Balkans or Istanbul, and my default even for the expanded trip. A short, meaningful experience of Austria, not simply passing through.</p></div>
+        <div class="guide-card"><h3>2. Vienna + Bratislava</h3><p class="duration">+2 days · 3 Vienna nights; ideally 2–3 full Vienna days + ½–1 day Bratislava</p><p><b class="plus">Pros:</b> Two capitals, imperial history, coffeehouses, architecture and a taste of Slovakia. No hotel change for Bratislava. Historic center and one palace in Vienna; Slovak lunch, castle and Old Town in Bratislava.</p><p><b class="minus">Cons:</b> One full Vienna day here is a sampler; about seven hours onward to Venice. Less dramatic Alpine immersion than Innsbruck.</p><p class="fit"><b>My take:</b> Best extended route for cultural diversity. Steves includes Bratislava as a Vienna side trip and praises its walkability. <a href="https://www.ricksteves.com/watch-read-listen/read/articles/booming-bratislava?extras=true" target="_blank" rel="noopener">Bratislava article</a>.</p></div>
+        <div class="guide-card"><h3>3. Salzburg + Ljubljana</h3><p class="duration">+2 days · 1 night each; ideally 2 Salzburg nights + 2 Ljubljana nights</p><p><b class="plus">Pros:</b> Salzburg's Baroque streets, fortress, cathedral, Mirabell gardens, Mozart sites and mountain views make it a substantive Austrian stop. Ljubljana offers a distinct Slovenian culture, riverfront and castle. Scenic rail between them.</p><p><b class="minus">Cons:</b> Two hotel changes, only an afternoon/evening in Ljubljana, and a coach or more complicated trains to Venice. No time for Lake Bled or an Alps day trip.</p><p class="fit"><b>My take:</b> A very good alternative if Austria + Slovenia appeal more than big capitals. Steves loves Salzburg's historic core and landscape, and Ljubljana's relaxed café culture. <a href="https://www.ricksteves.com/europe/austria/salzburg" target="_blank" rel="noopener">Salzburg</a> · <a href="https://www.ricksteves.com/europe/slovenia/ljubljana" target="_blank" rel="noopener">Ljubljana</a>.</p></div>
+        <div class="guide-card"><h3>Optional addition: Prague</h3><p class="duration">+1 day via Zürich; +2 via Amsterdam/Luxembourg · ideally 2–3 full days</p><p><b class="plus">Pros:</b> Czech architecture, history, food and a new cultural region. A compact introduction via sleeper preserves Munich.</p><p><b class="minus">Cons:</b> One intensive day with a late train, potential fatigue, few interiors. The non-Zürich detour backtracks from Munich. With Vienna/Bratislava or Salzburg/Ljubljana it consumes all three ordinary flexible days via Zürich, unless you trade Versailles.</p><p><b>Do this:</b> Store your bag, visit Old Town Square and the clock, walk Charles Bridge to Malá Strana, explore Prague Castle and St. Vitus; have Czech lunch, then Wenceslas Square if time. For a longer stay, add Josefov/Jewish Quarter, museums and an evening concert.</p><p class="fit"><b>My take:</b> Keep as a choice, not a must. Steves and Hewitt give Prague three days in their regional itinerary. His <a href="https://www.ricksteves.com/watch-read-listen/read/articles/a-walk-across-prague" target="_blank" rel="noopener">Prague walk</a> is a great fit for this compressed day.</p></div>
+      </div><p class="guide-note" style="margin:12px 0 0"><strong>Dropped:</strong> Budapest (excellent city, but deserves 2–3 full days and makes the Italy transfer longer); Innsbruck + Vienna + Bratislava (too much Austrian duplication on this fixed trip); Ljubljana alone (it would pass through Austria without a meaningful visit). Salzburg + Ljubljana is the better Slovenia option.</p>
+    </div>
+  </details>
+  <details class="guide-section">
+    <summary>Paris → Munich — which stopover makes most sense?</summary>
+    <div class="guide-body"><div class="guide-grid">
+      <div class="guide-card best"><h3>Zürich (default)</h3><p class="duration">+0 days · 5–6 hours in town; 1–2 days ideally</p><p><b class="plus">Pros:</b> Day trains, lake and Old Town, actual Swiss cultural experience and a more predictable hotel night. Pragmatic rail routing; the Alps are a backdrop, not the close-up valley experience of Innsbruck.</p><p><b class="minus">Cons:</b> Long travel day, expensive city, limited Swiss mountain time and exact late train must be checked.</p><p class="fit"><b>My take:</b> Best balance, also the more efficient Prague connection.</p></div>
+      <div class="guide-card"><h3>Amsterdam</h3><p class="duration">+0 days · about 6–8 hours; ideally 2–3 full days</p><p><b class="plus">Pros:</b> Very different Dutch culture, canals, neighborhoods and memorable architecture; makes use of an overnight train.</p><p><b class="minus">Cons:</b> More northerly detour; overnight sleep and construction changes, very little time for museums.</p><p class="fit"><b>My take:</b> Can be worthwhile if the Nightjet runs and you can rest well.</p></div>
+      <div class="guide-card"><h3>Luxembourg</h3><p class="duration">+0 days · 4–6 hours; ideally 1 full day</p><p><b class="plus">Pros:</b> Compact historic center, fortifications, Grund and distinct multilingual slice of Europe that's well suited to a brief visit.</p><p><b class="minus">Cons:</b> Connection through Koblenz to a late sleeper; less predictable than Zürich and potentially tiring.</p><p class="fit"><b>My take:</b> Interesting, but below Zürich and Amsterdam for this trip.</p></div>
+    </div></div>
+  </details>
+  <details class="guide-section" open>
+    <summary>Expanded Italy — pros, cons &amp; time for each choice</summary>
+    <div class="guide-body">
+      <p class="guide-note"><a href="https://www.ricksteves.com/europe/italy/itinerary" target="_blank" rel="noopener">Rick Steves' Italy priorities</a> put Rome and Florence first, followed by Venice and then the Cinque Terre; the Naples Bay area comes later in a longer trip. He and Gene Openshaw recommend at least one carefully planned day in Florence. The times below are <strong>my</strong> recommended durations, not his exact prescriptions. Each + day counts against the same three-day pool, or four if you explicitly trade Versailles.</p>
+      <div class="guide-grid">
+        <div class="guide-card best"><h3>Full Florence day</h3><p class="duration">+1 day · 2 nights total; ideally 1–2 full days</p><p><b class="plus">Pros:</b> A proper Renaissance city experience, no extra hotel change. Arrival day for Duomo/Ponte Vecchio and wandering; full day for Uffizi, Accademia, Oltrarno and food.</p><p><b class="minus">Cons:</b> One fewer optional excursion elsewhere. Both Uffizi and Accademia usually close Mondays; reserve timed tickets and check your date.</p><p class="fit"><b>My take:</b> Top priority for the expanded trip. <a href="https://www.ricksteves.com/europe/italy/florence-itinerary" target="_blank" rel="noopener">Steves' Florence plan</a> · <a href="https://www.uffizi.it/en/the-uffizi" target="_blank" rel="noopener">Uffizi</a> · <a href="https://www.galleriaaccademiafirenze.it/en/visit/" target="_blank" rel="noopener">Accademia</a>.</p></div>
+        <div class="guide-card"><h3>Cinque Terre · 1 night</h3><p class="duration">+1 day · brief sampler; 2 nights preferable</p><p><b class="plus">Pros:</b> Colorful cliffside villages, coastal terrain, vineyards, hiking and Ligurian food; strong geographic contrast to Italian cities.</p><p><b class="minus">Cons:</b> Extra train day and hotel base; little hiking time. Choose two villages, not all five. Crowds/weather/trail closures matter.</p><p class="fit"><b>My take:</b> Good if you're happy with a sampler; stay near the station in La Spezia or within a village if practical. <a href="https://www.ricksteves.com/europe/italy/cinque-terre" target="_blank" rel="noopener">Steves' Cinque Terre</a>.</p></div>
+        <div class="guide-card"><h3>Cinque Terre · 2 nights</h3><p class="duration">+2 days · 1 full day + arrival afternoon; ideal minimum 2 nights</p><p><b class="plus">Pros:</b> Enough time for several villages, a coastal trail, lunch and an evening without trying to do everything before the train.</p><p><b class="minus">Cons:</b> Normally leaves just one flexible day; the optional Versailles swap lets you keep both Florence and an island without rushing the coast.</p><p class="fit"><b>My take:</b> My preferred duration for Cinque Terre. Combine with full Florence or an island; trade Versailles for room to do both. A stronger choice than the rushed one-night sampler if hiking and scenery win.</p></div>
+        <div class="guide-card best"><h3>Pompeii from Rome</h3><p class="duration">+1 day · 1 full-day excursion; 4–6 hours on site</p><p><b class="plus">Pros:</b> Extraordinary preserved Roman streets and a direct historical/geological connection to Vesuvius. No hotel move; pairs well with Florence and Hydra.</p><p><b class="minus">Cons:</b> Long round trip, local train connection, walking heat and crowds. Gives virtually no meaningful Naples experience.</p><p class="fit"><b>My take:</b> Best archaeology with limited time; do Pompeii only, not Naples, Vesuvius and Pompeii all in one day.</p></div>
+        <div class="guide-card"><h3>Naples + Pompeii</h3><p class="duration">+2 days · 2 nights Naples; ideally 2–3 full days</p><p><b class="plus">Pros:</b> Time for authentic southern Italian street life, pizza, historic center and a separate Pompeii day. Removes the Rome round trip.</p><p><b class="minus">Cons:</b> Extra hotel, limited time for archaeology museum; requires a good Naples–Athens flight or a revised route.</p><p class="fit"><b>My take:</b> Stronger than a Rome day trip if Naples interests you. Pair with Florence <em>or</em> Hydra.</p></div>
+        <div class="guide-card"><h3>Amalfi Coast</h3><p class="duration">+2 days · 2 Naples nights; ideally 2–3 nights on/near the coast</p><p><b class="plus">Pros:</b> Steep coastal mountains, iconic seaside towns, scenic ferry and Mediterranean contrast. Time for Amalfi and/or Positano.</p><p><b class="minus">Cons:</b> Train + weather-dependent ferry, busy roads and crowds; Naples base makes a long day. No Pompeii visit in this selection.</p><p class="fit"><b>My take:</b> Choose if scenery beats archaeology. With only one coast opportunity, Cinque Terre is more convenient to Florence and Rome.</p></div>
+        <div class="guide-card"><h3>Naples + Pompeii + Amalfi</h3><p class="duration">+3 days · 3 Naples nights; ideally 3–4 full days regionally</p><p><b class="plus">Pros:</b> Naples on arrival, dedicated Pompeii and dedicated coast day. City, ancient history and rugged shore in one region.</p><p><b class="minus">Cons:</b> Uses all three ordinary flexible days, so no full Florence day, Prague, Central Europe expansion or Greek excursion unless Versailles is traded; arrival-day Naples is compact.</p><p class="fit"><b>My take:</b> Only if southern Italy is your priority. In his <a href="https://www.ricksteves.com/watch-read-listen/read/articles/naples-sorrento-and-the-amalfi-coast" target="_blank" rel="noopener">Naples Bay guide</a>, Steves recommends at least three days in the region and favors Sorrento as a base. Naples is our practical base for the airport.</p></div>
+      </div>
+    </div>
+  </details>
+  <details class="guide-section" open>
+    <summary>Expanded Greece — islands, mainland &amp; how long to stay</summary>
+    <div class="guide-body">
+      <p class="guide-note">Steves' <a href="https://www.ricksteves.com/europe/greece/itinerary" target="_blank" rel="noopener">Greece itinerary</a> prioritizes Athens, then Hydra, Delphi and Nafplio/Peloponnese; farther islands come with more time. His <a href="https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" target="_blank" rel="noopener">island guide</a> favors Hydra for proximity and relaxed atmosphere and highlights Santorini's extraordinary volcanic landscape. I didn't find a specific Rick Steves priority ranking for Aegina, Paros, Naxos or Meteora; my assessments of those use travel feasibility and destination resources.</p>
+      <div class="guide-grid">
+        <div class="guide-card best"><h3>Hydra</h3><p class="duration">+1 day · day trip; ideal 1–2 nights</p><p><b class="plus">Pros:</b> Car-free harbor, stone houses, coastal walks, lunch by the sea; maximizes island time within easy ferry reach of Athens.</p><p><b class="minus">Cons:</b> Day-tripper crowds, rocky swimming spots, wind/cancellations; no nightlife or overnight ambience on this plan.</p><p class="fit"><b>My take:</b> Co-favorite with Aegina; Steves’ personal favorite island. Choose this for an especially picturesque, peaceful harbor, car-free walks and atmosphere. Typically 1½–2 hours or more each way; no extra hotel.</p></div>
+        <div class="guide-card best"><h3>Aegina (slight preference)</h3><p class="duration">+1 day · day trip; ideal 1–2 nights</p><p><b class="plus">Pros:</b> Short ferry from Piraeus, temple of Aphaia, pistachios, fish market and Greek island life. More archaeological variety than Hydra.</p><p><b class="minus">Cons:</b> Temple is outside the port, requiring a local transfer. Less visually distinctive than Hydra or the Cyclades.</p><p class="fit"><b>My take:</b> Slightly better fit for your interests in Greek history, culture and efficient travel. Boats take roughly 45–75 minutes each way depending on vessel. Aegina Town, fish market, Temple of Aphaia and pistachios make a substantive day. Arrange local transport to the temple and verify ferry times. <a href="https://www.visitgreece.gr/en/mainland/saronic-islands/aegina" target="_blank" rel="noopener">Visit Greece</a>.</p></div>
+        <div class="guide-card"><h3>Delphi</h3><p class="duration">+1 day · long day trip; ideal 1 overnight</p><p><b class="plus">Pros:</b> Ancient sanctuary, museum and dramatic mountain setting — a very different Greek landscape from Athens. A top Steves side trip.</p><p><b class="minus">Cons:</b> Several hours each direction by road; archaeological emphasis may overlap with Rome and Pompeii.</p><p class="fit"><b>My take:</b> Best mainland choice if ancient Greece and mountains excite you more than island scenery.</p></div>
+        <div class="guide-card"><h3>Nafplio</h3><p class="duration">+1 day · long day trip; ideal 2 nights with nearby ruins</p><p><b class="plus">Pros:</b> Coastal old town, Palamidi fortress, waterfront and more local Greek town life. Steves ranks it highly as a Peloponnese base for Mycenae and Epidavros.</p><p><b class="minus">Cons:</b> Several hours of bus/car travel. One day cannot also comfortably include both archaeological sites.</p><p class="fit"><b>My take:</b> Strong mainland option, but Hydra is more efficient for a first Greek island experience.</p></div>
+        <div class="guide-card"><h3>Paros</h3><p class="duration">+3 days · 2 nights; ideally 3–4 nights</p><p><b class="plus">Pros:</b> Cycladic lanes, harbor towns, villages, beaches and balanced local/resort feel. Parikia and Naoussa make a good sampler.</p><p><b class="minus">Cons:</b> Ferry transfers consume substantial time; one full day, another hotel change, all three ordinary flexible days spent.</p><p class="fit"><b>My take:</b> Beautiful, better for a later island-focused trip. <a href="https://www.visitgreece.gr/en/mainland/islands/paros" target="_blank" rel="noopener">Visit Greece</a>.</p></div>
+        <div class="guide-card"><h3>Naxos</h3><p class="duration">+3 days · 2 nights; ideally 3–4 nights</p><p><b class="plus">Pros:</b> Beaches, Portara, mountain villages, agriculture and more inland variety than a beach-only island.</p><p><b class="minus">Cons:</b> Longer ferry; exploring interior needs extra transport/time. Two nights only sample Chora and nearby areas.</p><p class="fit"><b>My take:</b> Perhaps the best longer island for your geographic interests, but Hydra makes more sense this time. <a href="https://www.visitgreece.gr/en/islands/cyclades/naxos" target="_blank" rel="noopener">Visit Greece</a>.</p></div>
+        <div class="guide-card"><h3>Santorini</h3><p class="duration">+3 days · 2 nights; ideally 3 nights</p><p><b class="plus">Pros:</b> Exceptional volcanic caldera, Fira/Oia architecture, cliff walks and geology; an obvious fit with your Earth science interests.</p><p><b class="minus">Cons:</b> Crowds, potentially high costs, lengthy ferry or extra flight. One full day means choosing rather than touring everything.</p><p class="fit"><b>My take:</b> Spectacular volcanic geography, but deprioritized for this trip: the transfer and return use essentially all three ordinary flex days. Preserve as an alternative, not a finalist; favor a future dedicated Greek island trip. <a href="https://www.ricksteves.com/europe/greece/santorini" target="_blank" rel="noopener">Steves' Santorini</a>.</p></div>
+        <div class="guide-card"><h3>Meteora</h3><p class="duration">+3 days · 2 nights; ideally 2–3 nights</p><p><b class="plus">Pros:</b> Extraordinary rock pillars and hilltop monasteries, distinctive Orthodox heritage and landscape; no island flights needed.</p><p><b class="minus">Cons:</b> Long mainland transfer and another hotel base. Verify live rail/coach service and monastery opening days.</p><p class="fit"><b>My take:</b> Geologically and culturally compelling, but too much for this crowded trip unless it is your top Greek priority. <a href="https://www.visitgreece.gr/en/routes/meteora-pilgrimage-between-heaven-and-earth" target="_blank" rel="noopener">Visit Greece</a>.</p></div>
+        <div class="guide-card"><h3>Athens + flexible time</h3><p class="duration">+0 day · protected 2 full days; extra unused days stay here</p><p><b class="plus">Pros:</b> Relax, explore the Agora, Acropolis Museum, National Archaeological Museum, Plaka and markets; no extra transfer risk before departure.</p><p><b class="minus">Cons:</b> Less geographic variety, no island experience if you don't add a trip.</p><p class="fit"><b>My take:</b> Excellent fallback, not wasted time. Rick recommends 2–3 days in Athens before adding destinations.</p></div>
+      </div>
+    </div>
+  </details>
+</div>
+
+<div id="calendar"><div class="section-label">Day-by-day itinerary</div><div class="tablewrap"><table><colgroup><col style="width:10%"><col style="width:26%"><col style="width:14%"><col style="width:20%"><col style="width:30%"></colgroup><thead><tr><th>Date / day</th><th>Route or city</th><th>Overnight</th><th>Transportation</th><th>Plan & verification</th></tr></thead><tbody id="tbody"></tbody></table></div></div>
+<details class="research"><summary>Research & booking references</summary><p class="sources-note">Checked December 21, 2026. These links support route feasibility, not reservations for June 2027. Exact departures, fares, outages, border documents and rental permissions require confirmation.</p><ol id="sources" class="source-list"></ol></details>
+<p class="footnote">Planning assumptions: all times approximate and local. The two-country Bosnia/Kotor excursion is one full-day loop, not two overnight stays. No fictitious prices or hotel reservations. For the Bari–Dubrovnik ferry, treat sailing availability and the extra travel time as a separate feasibility check, not an automatic substitute.</p>
+</section></div></main><script>
+const SOURCES = {
+ rickItaly:["Rick Steves | Italy: recommended itinerary","https://www.ricksteves.com/europe/italy/itinerary"],
+ rickFlorence:["Rick Steves & Gene Openshaw | Florence itinerary","https://www.ricksteves.com/europe/italy/florence-itinerary"],
+ uffizi:["Uffizi | Visit and hours","https://www.uffizi.it/en/the-uffizi"],
+ accademia:["Accademia | Visit and hours","https://www.galleriaaccademiafirenze.it/en/visit/"],
+ rickCinque:["Rick Steves | Cinque Terre","https://www.ricksteves.com/europe/italy/cinque-terre"],
+ rickNaples:["Rick Steves | Naples, Sorrento and Amalfi Coast","https://www.ricksteves.com/watch-read-listen/read/articles/naples-sorrento-and-the-amalfi-coast"],
+ rickGreece:["Rick Steves | Greece: recommended itinerary","https://www.ricksteves.com/europe/greece/itinerary"],
+ rickIslands:["Rick Steves | Greek island-hopping","https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics"],
+ rickAustria:["Rick Steves | Austria: recommended itinerary","https://www.ricksteves.com/europe/austria/itinerary"],
+ rickSalzburg:["Rick Steves | Salzburg destination guide","https://www.ricksteves.com/europe/austria/salzburg"],
+ rickLjubljana:["Rick Steves | Ljubljana destination guide","https://www.ricksteves.com/europe/slovenia/ljubljana"],
+ rickPrague:["Rick Steves | A walk across Prague","https://www.ricksteves.com/watch-read-listen/read/articles/a-walk-across-prague"],
+ rickEast:["Rick Steves and Cameron Hewitt | Eastern-Central Europe itinerary","https://www.ricksteves.com/europe/eastern-europe-itinerary"],
+ rickBrat:["Rick Steves | Bratislava","https://www.ricksteves.com/watch-read-listen/read/articles/booming-bratislava?extras=true"],
+ greeceAegina:["Visit Greece | Aegina","https://www.visitgreece.gr/en/mainland/saronic-islands/aegina"],
+ greeceNaxos:["Visit Greece | Naxos","https://www.visitgreece.gr/en/islands/cyclades/naxos"],
+ greeceParos:["Visit Greece | Paros","https://www.visitgreece.gr/en/mainland/islands/paros"],
+ greeceMeteora:["Visit Greece | Meteora","https://www.visitgreece.gr/en/routes/meteora-pilgrimage-between-heaven-and-earth"],
+ eurostar:["Eurostar | London, Brussels, Paris and Amsterdam","https://press.eurostar.com/section/about-us/key-figures/?country=UK&lang=eng"],
+ zurich:["SBB | Zürich–Munich, 3h32; last direct 17:32","https://www.sbb.ch/en/leisure-holidays/europe/countries-cities/germany/zurich-munich.html"],
+ pariszurich:["SBB | Paris–Zürich, approx. 4h","https://www.sbb.ch/en/leisure-holidays/europe/countries-cities/france/zurich-paris.html"],
+ ams:["Eurostar | Paris–Amsterdam, 3h20","https://www.eurostar.com/us-en/train/paris-to-amsterdam"],
+ nightjet:["ÖBB Nightjet | 2027 services and construction notices","https://www.nightjet.com/en/"],
+ njroute:["2027 Amsterdam–Munich Nightjet routing and times","https://alpsbyrail.com/munich-to-amsterdam-nightjet-guide/"],
+ lux:["SNCF | Paris–Luxembourg timetable","https://www.sncf-connect.com/en-ch/train/timetables/paris/luxembourg"],
+ moselle:["Seat61 | Luxembourg–Koblenz, approx. 2h23","https://www.seat61.com/international-trains/trains-from-Luxembourg.htm"],
+ prague:["SBB | Zürich–Prague EuroNight","https://www.sbb.ch/en/leisure-holidays/ideas/offer.html/staedtereisen/prag.html"],
+ praguemunich:["Länderbahn | Prague–Munich direct rail from Dec 2026","https://www.laenderbahn.com/alex/en/pressemeldung/laenderbahn-und-leo-express-schaffen-voraussetzungen-fuer-gemeinsamen-grenzueberschreitenden-verkehr-zwischen-muenchen-schwandorf-plzen-prag-ab-13-dezember-2026/"],
+ pragtime:["Prague–Munich timetable example, 5h43","https://czech-transport.com/index.php?id=481"],
+ oebb:["ÖBB | Vienna/Munich rail","https://www.oebb.at/en/reiseplanung-services/oebb-zugverbindungen/zugverbindungen-europa/muenchen"],
+ venice:["ÖBB | direct daytime trains Vienna–Venice","https://www.oebb.at/en/reiseplanung-services/oebb-zugverbindungen/zugverbindungen-europa/venedig"],
+ bratislava:["ÖBB | Vienna–Bratislava, approx. 1h","https://www.oebb.at/en/regionale-angebote/ueberregionale-angebote/bratislava-ticket"],
+ salzburg:["Slovenian Railways | Salzburg–Ljubljana timetable, approx. 4h","https://potniski.sz.si/en/international-travel/austria-a/salzburg/"],
+ ljbus:["FlixBus | Ljubljana–Venice, from 3h","https://global.flixbus.com/bus-routes/bus-ljubljana-venice"],
+ ljrail:["Slovenian Railways | Ljubljana–Trieste/Udine rail","https://potniski.sz.si/en/international-travel/italy-i/trieste-trieste-airport-palmanova-udine/"],
+ inn:["Innsbruck Tourism | Alpine scenery and Nordkette","https://www.innsbruck.info/en/sightseeing/nordkette.html"],
+ tren:["Trenitalia | Venice–Florence 2h13; Florence–Rome 1h30","https://www.trenitalia.com/en/connections/to-florence-with-frecciarossa.html"],
+ cinque:["Cinque Terre National Park | trails and rail card","https://www.parconazionale5terre.it/page.php?id=533"],
+ cinqueRail:["Trenitalia | regional services to Cinque Terre","https://www.trenitalia.com/content/trenitalia/en/connections/travel-around-5-terre.html"],
+ naples:["Trenitalia | Rome–Naples in just over 1h","https://www.trenitalia.com/en/connections/travel-between-rome-and-naples-with-frecciarossa.html"],
+ pompeii:["Pompeii Archaeological Park | tickets and 2027 rules","https://pompeiisites.org/en/visiting-info/timetables-and-tickets/"],
+ pomtrain:["Pompeii | access by local train","https://pompeiisites.org/en/visiting-info/how-to-get-there/"],
+ amalfi:["Travelmar | Salerno–Amalfi–Positano ferry timetables","https://www.travelmar.it/en/timetable"],
+ napath:["Aegean | Naples–Athens flights","https://flights.aegeanair.com/en/flights-from-naples-to-athens"],
+ ath:["Aegean | airline schedule and booking","https://en.aegeanair.com/"],
+ hydra:["Hellenic Seaways | Hydra, from 1h30 per ferry leg","https://www.hellenicseaways.gr/en-gb/destinations/hydra-the-lady-of-the-saronic-gulf"],
+ aegina:["Saronic Ferries | Aegina from Piraeus","https://www.sf.gr/en/destinations/aegina"],
+ paros:["Blue Star Ferries | Paros, approx. 4h10 from Piraeus","https://www.bluestarferries.com/en-gb/destinations/why-should-i-visit-paros"],
+ naxos:["Blue Star Ferries | Naxos, from 5h20 from Piraeus","https://www.bluestarferries.com/en-gb/destinations/why-should-i-visit-naxos"],
+ santorini:["Hellenic Seaways | Piraeus departure gates and islands","https://www.hellenicseaways.gr/en-gb/piraeus-port-map"],
+ nafplio:["Visit Greece | Nafplio and buses","https://www.visitgreece.gr/en/islands/Peloponnes/nafplio"],
+ dbvath:["Aegean | Dubrovnik–Athens route","https://flights.aegeanair.com/en/flights-from-dubrovnik-to-athens"],
+ ist:["Turkish Airlines | Rome–Istanbul","https://www.turkishairlines.com/en/flights-from-rome-to-istanbul"],
+ bari:["Jadrolinija | Bari–Dubrovnik line","https://www.jadrolinija.hr/en/travel/dubrovnik-bari"],
+ db:["DB | date-specific train search","https://int.bahn.de/en"],
+ croatia:["Croatia Airlines | flights","https://www.croatiaairlines.com/"],
+ euro:["European Union | travel documents and border information","https://europa.eu/youreurope/citizens/travel/entry-exit/index_en.htm"]
+};
+const NORTH={
+ zurich:{label:"Zürich",desc:"Paris ~07:20 → Zürich ~11:26; ~6h in city; 17:32 → Munich ~21:05. Hotel night."},
+ amsterdam:{label:"Amsterdam + Nightjet",desc:"Early Eurostar (~3h20); ~7–8h canals and city; sleeper around 19:00 → Munich next morning."},
+ lux:{label:"Luxembourg + Nightjet",desc:"Early TGV (~2h15); explore Luxembourg; evening regional to Koblenz (~2h23); late sleeper. Confirm boarding and buffer."}
+};
+const CENTRAL={
+ innsbruck:{label:"Innsbruck stopover (preferred)",days:0,desc:"4h Alpine stop, then Brenner rail route to Venice. No extra nights or flexible days."},
+ vienna:{label:"Vienna + Bratislava",days:2,desc:"Late train from Munich; full Vienna day and Bratislava day trip; direct day train to Venice."},
+ salzburg:{label:"Salzburg + Ljubljana",days:2,desc:"One night each in Salzburg and Ljubljana; onward to Venice. Replaces Innsbruck and lets you experience Austria and Slovenia."}
+};
+const CINQUE={none:{label:"No Cinque Terre",days:0},sample:{label:"Cinque Terre — 1 night",days:1},full:{label:"Cinque Terre — 2 nights",days:2}};
+const SOUTH={none:{label:"No southern Italy extension",days:0},pomday:{label:"Pompeii day trip from Rome",days:1},naples:{label:"Naples + Pompeii — 2 nights",days:2},amalfi:{label:"Amalfi Coast — 2 nights in Naples",days:2},both:{label:"Naples + Pompeii + Amalfi — 3 nights",days:3}};
+const GREECE={flex:{label:"Athens + flexible time",days:0},hydra:{label:"Hydra day trip",days:1},aegina:{label:"Aegina day trip",days:1},nafplio:{label:"Nafplio day trip",days:1},delphi:{label:"Delphi day trip",days:1},paros:{label:"Paros — 2 nights",days:3},naxos:{label:"Naxos — 2 nights",days:3},santorini:{label:"Santorini — 2 nights",days:3},meteora:{label:"Meteora — 2 nights",days:3}};
+const ENDINGS={balkans:{label:"Original Balkans",desc:"Dubrovnik, Bosnia & Herzegovina, Montenegro, Athens. Innsbruck stopover; adventurous Adriatic ending."},istanbul:{label:"Istanbul",desc:"Innsbruck stopover; two full days in Istanbul, then Athens."},expanded:{label:"Expanded Italy & Greece",desc:"Choose extra Florence, Italian coast/archaeology, Greek islands, or Central Europe."}};
+const DEFAULT={ending:"balkans",north:"zurich",prague:false,florence:false,skipVersailles:false,central:"innsbruck",cinque:"none",south:"none",greece:"flex"};
+function buildPlan(input){
+ const s={...DEFAULT,...input}, expanded=s.ending==="expanded", available=3+(expanded&&s.skipVersailles?1:0), c=CENTRAL[s.central], d=(s.florence?1:0)+(s.prague?(s.north==="zurich"?1:2):0)+c.days+(expanded?CINQUE[s.cinque].days+SOUTH[s.south].days+GREECE[s.greece].days:0);
+ let errors=[];
+ if(!expanded&&(s.prague||s.florence||s.skipVersailles||s.central!=="innsbruck"))errors.push("Balkans and Istanbul use only the classic Innsbruck stopover; extra Florence, Prague, a Versailles trade-off and other Central Europe stops require Expanded Italy & Greece.");
+ if(expanded&&d>available)errors.push("This selection needs "+d+" flexible days, but "+available+" are available while protecting two full days in Paris, Venice, Rome and Athens. Remove "+(d-available)+" day(s)."+(!s.skipVersailles?" Or trade the Versailles day for one additional flexible day.":""));
+ const days=[];
+ const add=(country,city,sleep,kind,transport,time,notes,refs=[])=>days.push({country,city,sleep,kind,transport,time,notes,refs});
+ const stay=(country,city,notes,refs=[])=>add(country,city,city,"Full day","Local transit","",notes,refs);
+ const travel=(country,city,sleep,transport,time,notes,refs=[])=>add(country,city,sleep,"Travel + sightseeing",transport,time,notes,refs);
+ const overnight=(country,city,transport,time,notes,refs=[])=>add(country,city,"Overnight train","Night train",transport,time,notes,refs);
+ add("USA","Depart U.S.","Transatlantic flight","Flight","Outbound flight","May 25","Overnight to London; enter actual airfare once.",[]);
+ travel("United Kingdom","Arrive London","London","Flight / airport transfer","Arrival TBD","Arrival afternoon; settle in, Thames / Westminster.");
+ stay("United Kingdom","London","Westminster, Parliament, Buckingham Palace, South Bank.");
+ stay("United Kingdom","London","British Museum, Tower of London or markets; keep flexible.");
+ travel("UK / Belgium / France","London → Brussels → Paris","Paris","Eurostar x2","~1h53 + ~1h22 (+ stopover)","Early Eurostar; 4–6h in Brussels (Grand Place, old town), evening Paris.",["eurostar"]);
+ stay("France","Paris","Historic center, Île de la Cité, Louvre or Musée d'Orsay.");
+ stay("France","Paris","Eiffel Tower, neighborhoods, Seine; flexible museum day.");
+ if(!expanded||!s.skipVersailles)add("France","Versailles day trip","Paris","Day trip","RER / local rail","Allow a full day","Versailles palace and gardens; reserve entry.");
+ if(s.north==="zurich"&&s.prague&&expanded){
+   overnight("France / Switzerland","Paris → Zürich → Prague","TGV + EuroNight","~4h + overnight","Explore Zürich before evening sleeper. Confirm sleeper timetable and availability.",["pariszurich","prague"]);
+   travel("Czechia / Germany","Prague → Munich","Munich","Direct EC","~5h43; example 17:35–23:18","Morning arrival, store backpack. Old Town Square and Astronomical Clock → Charles Bridge → Malá Strana → castle and St. Vitus (choose exterior or one interior). Czech lunch, Wenceslas Square if time; leave a generous station buffer. Skip extra museums on this compressed visit.",["prague","praguemunich","pragtime","rickPrague"]);
+ }else if(s.north==="zurich"){
+   travel("France / Switzerland / Germany","Paris → Zürich → Munich","Munich","TGV + EuroCity","~4h04 + ~3h32; 17:32 onward example","Aim 07:20→11:26 Zürich, explore old town/lake for ~6h; arrive Munich ~21:05. Confirm date.",["pariszurich","zurich"]);
+ }else if(s.north==="amsterdam"){
+   overnight("France / Netherlands / Germany","Paris → Amsterdam → Munich","Eurostar + Nightjet","~3h20 + overnight (around 19:00)","Canals, Jordaan and lunch; reserve museum if desired. 2027 construction timetable may vary.",["ams","nightjet","njroute"]);
+ }else{
+   overnight("France / Luxembourg / Germany","Paris → Luxembourg → Koblenz → Munich","TGV + regional + Nightjet","~2h15 + ~2h23 + overnight","Explore old town and Grund. Leave early enough for a generous Koblenz buffer; validate late-night boarding.",["lux","moselle","njroute","nightjet"]);
+ }
+ stay("Germany","Munich","Marienplatz, English Garden, museums or beer hall. Protect the full day.");
+ if(s.prague&&expanded&&s.north!=="zurich"){
+   travel("Germany / Czechia","Munich → Prague","Prague","Direct train","~5h45","Early departure; afternoon Old Town and Charles Bridge.",["praguemunich"]);
+   travel("Czechia / Germany","Prague → Munich","Munich","Direct evening train","~5h43; example 17:35–23:18","Castle, riverside and lunch; return Munich late. A two-day detour rather than replacing Munich.",["pragtime","praguemunich"]);
+ }
+ if(s.central==="innsbruck"||!expanded){
+   travel("Germany / Austria / Italy","Munich → Innsbruck → Venice","Venice","Rail via Brenner","~2h + ~4–5h (+ stopover)","4h Innsbruck: old town and mountain views; Nordkette only if connections/time allow.",["inn","db","venice"]);
+ }else if(s.central==="salzburg"){
+   travel("Germany / Austria","Munich → Salzburg","Salzburg","Day train","~1.5–2h","Early train; Hohensalzburg Fortress, cathedral, Getreidegasse, Mozart’s birthplace or Mirabell gardens. Dinner or concert if time. Sleep Salzburg.",["oebb","db","rickSalzburg"]);
+   travel("Austria / Slovenia","Salzburg → Ljubljana","Ljubljana","Rail via Villach","~4h; example 08:07–12:25","Afternoon and evening: Triple Bridge, central market, castle viewpoint, riverside café and Slovenian dinner. Stay in Ljubljana; skip Lake Bled on this tight route.",["salzburg","rickLjubljana"]);
+   travel("Slovenia / Italy","Ljubljana → Venice","Venice","Coach or rail via Trieste","Coach ~3h","Morning or midday transfer; Venice arrival afternoon.",["ljbus","ljrail"]);
+ }else{
+   const prior=days.pop();
+   days.push({...prior,country:"Germany / Austria",city:"Munich (full sightseeing day) → Vienna",sleep:"Vienna",kind:"Full day + evening train",transport:"Railjet",time:"~4h; evening",notes:prior.notes+" Late train to Vienna; check last departure. You may need to leave Munich by early evening.",refs:["oebb","db"]});
+   stay("Austria","Vienna","Schönbrunn or Hofburg, Ringstrasse, coffeehouse, historic center.");
+     add("Austria / Slovakia","Bratislava day trip","Vienna","Day trip","Regional train","~1h each way","Old town, castle, cafés; return Vienna. No hotel change.",["bratislava"]);
+     travel("Austria / Italy","Vienna → Venice","Venice","Direct daytime Railjet","~7h10","Railjet via Graz and Villach. Vienna–Venice sleeper suspended May 24/25–July 11.",["venice","nightjet"]);
+ }
+ stay("Italy","Venice","San Marco, Doge's Palace, Rialto; explore quieter neighborhoods.");
+ stay("Italy","Venice","Second full day: islands, canals and wandering.");
+ travel("Italy","Venice → Florence","Florence","Frecciarossa","~2h13","Early train, Duomo, historic center, Uffizi or sunset. Long sightseeing day.",["tren"]);
+ if(expanded&&s.florence)stay("Italy","Florence","Full day: book Uffizi or Accademia (both normally closed on Mondays), explore the Duomo complex, Ponte Vecchio, Oltrarno and a Tuscan dinner. Pace according to your interests.",["rickItaly","rickFlorence","uffizi","accademia"]);
+ if(expanded&&s.cinque!=="none"){
+   travel("Italy","Florence → La Spezia / Cinque Terre","La Spezia","Regional rail via Pisa","~2.5–3.5h; verify","Afternoon Manarola and/or Riomaggiore; take time for a seaside meal. La Spezia is the practical rail base, or stay inside a village for the evening atmosphere. Choose two villages on the one-night plan; check trail status.",["cinque","cinqueRail","tren"]);
+   if(s.cinque==="full")add("Italy","Cinque Terre villages","La Spezia","Full day","Regional rail / walking","Full day","Start early: Vernazza and Monterosso, plus Corniglia or an open coastal trail if time allows. Choose a few villages and linger rather than rush all five. Reserve Via dell’Amore if desired.",["cinque","cinqueRail"]);
+   travel("Italy","La Spezia → Rome","Rome","Intercity / high-speed with transfer","~3.5–5h; verify","Travel to Rome; check in and explore evening.",["tren","db"]);
+ }else travel("Italy","Florence → Rome","Rome","Frecciarossa","~1h30","Morning Florence time or midday train; Rome arrival afternoon.",["tren"]);
+ stay("Italy","Rome","Colosseum, Roman Forum and Palatine Hill; reserve admission.");
+ stay("Italy","Rome","Vatican / St. Peter's, historic center; keep two full Rome days.");
+ if(s.ending==="balkans"){
+   travel("Italy / Croatia","Rome → Dubrovnik","Dubrovnik","Flight","Date/time TBD","Prefer direct flight if offered June 11; Bari ferry contingency changes dates and uses sightseeing time.",["croatia","bari"]);
+   add("Croatia / Bosnia & Herzegovina / Montenegro","Trebinje + Kotor road trip","Dubrovnik","Day trip","Rental car","Full day; border queues variable","Confirm rental cross-border permission, insurance, documents, border hours and parking. Prefer one destination if delays threaten quality.",["euro"]);
+   stay("Croatia","Dubrovnik","Old Town and city walls; protect full day.");
+   travel("Croatia / Greece","Dubrovnik → Athens","Athens","Flight","Direct seasonal route; verify","Direct seasonal flight if available; otherwise reassess dates/connections.",["dbvath"]);
+ }else if(s.ending==="istanbul"){
+   travel("Italy / Türkiye","Rome → Istanbul","Istanbul","Flight","Date/time TBD","Check FCO–IST and airport transfer; afternoon/evening if possible.",["ist"]);
+   stay("Türkiye","Istanbul","Historic Sultanahmet: Hagia Sophia, Blue Mosque, Topkapı Palace.");
+   stay("Türkiye","Istanbul","Bosphorus, markets, Galata; leave time to explore.");
+   travel("Türkiye / Greece","Istanbul → Athens","Athens","Flight","Date/time TBD","Check direct flight and transfer.",["ath"]);
+ }else{
+   if(s.south==="pomday")add("Italy","Rome → Pompeii → Rome","Rome","Day trip","High-speed + local rail","~1h Rome–Naples + local each way","Early train and several hours at archaeological park; book timed ticket.",["naples","pomtrain","pompeii"]);
+   if(["naples","amalfi","both"].includes(s.south)){
+     travel("Italy","Rome → Naples","Naples","Frecciarossa","Just over 1h","Naples historic center, pizza, waterfront. Base here for day trips and airport.",["naples"]);
+     if(s.south==="naples"||s.south==="both")add("Italy","Pompeii day trip","Naples","Day trip","Local rail","Local rail + full visit","Archaeological park, book ahead, avoid packing in a second major attraction.",["pomtrain","pompeii"]);
+     if(s.south==="amalfi"||s.south==="both")add("Italy","Amalfi Coast day trip","Naples","Day trip","Train to Salerno + ferry","Amalfi–Positano ~25 min; Salerno–Amalfi ~35 min","Early Naples–Salerno rail; ferry to Amalfi and/or Positano. Check weather, April 2027 timetable, last return.",["amalfi","naples"]);
+   }
+   const from=["naples","amalfi","both"].includes(s.south)?"Naples":"Rome";
+   travel("Italy / Greece",from+" → Athens","Athens","Flight","Date/time TBD","Check nonstop flight and arrival. If Naples flight unavailable, reassess (not assumed booked).",[from==="Naples"?"napath":"ath"]);
+   const island={paros:["Paros","~4h10 ferry","paros","Parikia, Naoussa, beaches"],naxos:["Naxos","~5h20+ ferry","naxos","Old town, Portara, beaches"],santorini:["Santorini","Ferry or short flight; verify","santorini","Fira/Oia, caldera, volcanic scenery"],meteora:["Kalambaka / Meteora","Rail/coach via mainland; verify","ath","Monasteries and remarkable rock formations"]}[s.greece];
+   if(island){
+     travel("Greece","Athens → "+island[0],island[0],s.greece==="meteora"?"Rail / coach":"Ferry / flight",island[1],"Travel early, get settled; weather and last connections vary.",[island[2]]);
+     stay("Greece",island[0],island[3],[island[2]]);
+     travel("Greece",island[0]+" → Athens","Athens",s.greece==="meteora"?"Rail / coach":"Ferry / flight",island[1],"Allow a buffer before international flight; no same-day international connection.",[island[2]]);
+   }else if(s.greece!=="flex"){
+     const trips={hydra:["Hydra","High-speed ferry","~1h30–2h+ each way","Early ferry; explore the harbor, historic lanes and coastal paths; lunch by the sea; return to Athens without a hotel change. Check last ferry.","hydra"],aegina:["Aegina","Ferry","~45–75 min each way depending on vessel","Early ferry to Aegina Town; harbor and market, local bus/taxi to Temple of Aphaia, seaside lunch and pistachios. Agia Marina or a coastal stroll if time; check last ferry.","aegina"],nafplio:["Nafplio","Intercity bus / car","~2–3h each way; verify","Old town, harbor and fortress.","nafplio"],delphi:["Delphi","Coach / tour","Full day; verify","Archaeological site and mountain landscape.","ath"]};
+     const t=trips[s.greece];
+     add("Greece",t[0]+" day trip","Athens","Day trip",t[1],t[2],t[3],[t[4]]);
+   }
+ }
+ while(days.length<23)stay("Greece","Athens",days.filter(x=>x.city==="Athens"&&x.kind==="Full day").length===0?"Acropolis and Acropolis Museum; reserve entry.":"Plaka, Agora, neighborhoods or flexible Greek sightseeing.");
+ if(days.length!==23)errors.push("Calendar would exceed fixed June 17 departure; select fewer extensions.");
+ add("Greece / USA","Athens → home","Home","Flight","International flight","June 17","Leave ample airport time. Enter actual fare once.");
+ const dated=days.map((x,i)=>({...x,day:i,date:new Date(Date.UTC(2027,4,25+i)).toISOString().slice(0,10)}));
+ // Calendar-aware Florence museum guidance, particularly the Versailles swap.
+ for(const r of dated){
+   const monday=new Date(r.date+"T12:00:00Z").getUTCDay()===1;
+   if(monday&&r.city==="Florence"&&r.kind==="Full day"){
+     r.notes="Monday: Uffizi and Accademia are normally closed. Enjoy Duomo complex (check hours), Piazza della Signoria, Ponte Vecchio, Oltrarno, markets and Piazzale Michelangelo. Reserve Renaissance art on Sunday arrival or Tuesday morning before departing instead.";
+   }else if(monday&&r.city==="Venice → Florence"){
+     r.notes="Early train. Monday: Uffizi and Accademia normally closed. Walk the Duomo area, Piazza della Signoria, Ponte Vecchio and Oltrarno; book art for Tuesday if time allows.";
+     r.refs.push("uffizi","accademia");
+   }
+ }
+ if(dated.some(r=>r.city==="Florence"&&r.kind==="Full day"&&new Date(r.date+"T12:00:00Z").getUTCDay()===1)){
+   const next=dated.find(r=>r.city.startsWith("Florence →"));
+   if(next)next.notes="If desired, book an early Tuesday museum entry before the train; this shortens arrival-day sightseeing at your next stop. "+next.notes;
+ }
+ return {s,days:dated,errors:[...new Set(errors)],used:expanded?d:0,available:expanded?available:0,remaining:expanded?available-d:0};
+}
+const SCENARIOS=[
+ ["Balkans · classic Innsbruck",{},"Original Balkan ending with the Innsbruck stopover."],
+ ["Istanbul · classic Innsbruck",{ending:"istanbul"},"Two full Istanbul days; classic Innsbruck."],
+ ["Expanded · Florence + Pompeii + Hydra",{ending:"expanded",florence:true,south:"pomday",greece:"hydra"},"Extra full Florence day, Pompeii and a Greek island; no extra hotel change."],
+ ["Expanded · Naples, Pompeii + Hydra",{ending:"expanded",south:"naples",greece:"hydra"},"Two nights Naples and a Hydra day trip; Florence stays compact."],
+ ["Amsterdam stopover · Balkans",{north:"amsterdam"},"No extra days; Amsterdam stopover + sleeper."],
+ ["Luxembourg stopover · Balkans",{north:"lux"},"No extra days; Luxembourg, Koblenz + sleeper."],
+ ["Prague + Florence + Hydra",{ending:"expanded",prague:true,florence:true,greece:"hydra"},"Prague added without replacing Munich; Florence and Hydra still fit via Zürich."],
+ ["Prague + Pompeii + Hydra",{ending:"expanded",prague:true,south:"pomday",greece:"hydra"},"Three distinct experiences; compact Florence."],
+ ["Vienna + Bratislava + Florence",{ending:"expanded",central:"vienna",florence:true},"Extra Florence day and two Central European capitals; no Greek island."],
+ ["Vienna + Bratislava + Hydra",{ending:"expanded",central:"vienna",greece:"hydra"},"Full Vienna and Bratislava days, plus Hydra; compact Florence."],
+ ["Salzburg + Ljubljana + Florence",{ending:"expanded",central:"salzburg",florence:true},"Austria and Slovenia, extra Florence; no Greek island."],
+ ["Salzburg + Ljubljana + Hydra",{ending:"expanded",central:"salzburg",greece:"hydra"},"Two overnight cities; Hydra still fits."],
+ ["Cinque Terre + Florence + Hydra",{ending:"expanded",cinque:"sample",florence:true,greece:"hydra"},"One Ligurian night, full Florence day and Hydra."],
+ ["Cinque Terre (2 nights) + Hydra",{ending:"expanded",cinque:"full",greece:"hydra"},"Two nights Ligurian coast + Hydra; compact Florence."],
+ ["Cinque Terre + Naples/Pompeii",{ending:"expanded",cinque:"sample",south:"naples"},"One night Liguria + Naples/Pompeii."],
+ ["Naples/Pompeii + Florence",{ending:"expanded",south:"naples",florence:true},"Full Florence day plus Naples base; no Greek side trip."],
+ ["Amalfi + Aegina",{ending:"expanded",south:"amalfi",greece:"aegina"},"Naples base and coast day trip + Aegina."],
+ ["Amalfi + Pompeii",{ending:"expanded",south:"both"},"Three Naples nights for Pompeii and Amalfi."],
+ ["Greek island Paros",{ending:"expanded",greece:"paros"},"Two nights island plus Athens."],
+ ["Greek island Naxos",{ending:"expanded",greece:"naxos"},"Two nights island plus Athens."],
+ ["Santorini · lower priority",{ending:"expanded",greece:"santorini"},"Two nights caldera plus Athens; all three normal flexible days, not recommended for this trip."],
+ ["Meteora",{ending:"expanded",greece:"meteora"},"Two nights in mainland Greece plus Athens."],
+ ["Preferred · Florence + Cinque Terre (1 night) + Aegina",{ending:"expanded",florence:true,cinque:"sample",greece:"aegina"},"Current favorite: full Florence day, Ligurian coastal sampler and a shorter Greek island ferry."],
+ ["Cinque Terre (2 nights) + Aegina",{ending:"expanded",cinque:"full",greece:"aegina"},"Prioritize a full coastal day and island; compact Florence."],
+ ["Florence + Cinque Terre (2 nights) · Athens only",{ending:"expanded",florence:true,cinque:"full"},"Full days in Florence and Cinque Terre; use all three flexible days in Italy."],
+ ["Versailles swap · Florence + Cinque Terre (2 nights) + Aegina",{ending:"expanded",skipVersailles:true,florence:true,cinque:"full",greece:"aegina"},"Best balanced if willing to forgo Versailles. Two full Paris days; Monday Florence museums require alternate timing."],
+ ["Versailles swap · Florence + Cinque Terre (2 nights) + Hydra",{ending:"expanded",skipVersailles:true,florence:true,cinque:"full",greece:"hydra"},"Same four-day extension, with Hydra's car-free seaside setting."],
+ ["Vienna + Bratislava + Aegina",{ending:"expanded",central:"vienna",greece:"aegina"},"Two capitals and a Greek island; compact Florence."],
+ ["Salzburg + Ljubljana + Aegina",{ending:"expanded",central:"salzburg",greece:"aegina"},"Austria and Slovenia, plus a Greek island; compact Florence."],
+ ["Prague + Florence + Aegina",{ending:"expanded",prague:true,florence:true,greece:"aegina"},"Add Czech culture, Renaissance Italy and a Greek island via Zürich."],
+ ["Florence + Pompeii + Aegina",{ending:"expanded",florence:true,south:"pomday",greece:"aegina"},"Prioritize Roman archaeology rather than the Ligurian coast."]
+];
+if(typeof module!=="undefined")module.exports={SOURCES,NORTH,CENTRAL,CINQUE,SOUTH,GREECE,ENDINGS,DEFAULT,SCENARIOS,buildPlan};
+
+const $=id=>document.getElementById(id);
+let state={...DEFAULT};
+const preferredExpanded={...DEFAULT,...SCENARIOS[22][1]};
+let expandedCache={...preferredExpanded};
+const esc=s=>String(s??"").replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));
+const prettyDate=s=>new Date(s+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",weekday:"short",timeZone:"UTC"});
+function options(el,obj,chosen){el.innerHTML=Object.entries(obj).map(([k,v])=>'<option value="'+k+'">'+esc(v.label)+(v.days?' (+'+v.days+'d)':'')+'</option>').join("");el.value=chosen}
+for(const [name,desc] of Object.entries(ENDINGS)){$("endingButtons").innerHTML+='<button type="button" data-ending="'+name+'"><strong>'+esc(desc.label)+'</strong><span>'+esc(desc.desc)+'</span></button>'}
+$("preset").innerHTML='<option value="">Custom selection</option>'+[0,1,22,12,23,13,24,25,26,...SCENARIOS.map((_,i)=>i).filter(i=>![0,1,22,12,23,13,24,25,26].includes(i))].map(i=>'<option value="'+i+'">'+esc(SCENARIOS[i][0])+'</option>').join("");
+function sync(){
+ const expanded=state.ending==="expanded";
+ for(const b of $("endingButtons").children){const active=b.dataset.ending===state.ending;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active)}
+ options($("north"),NORTH,state.north);options($("central"),CENTRAL,state.central);options($("cinque"),CINQUE,state.cinque);options($("south"),SOUTH,state.south);options($("greece"),GREECE,state.greece);
+ for(const opt of $("central").options)opt.disabled=!expanded&&opt.value!=="innsbruck";
+ $("central").disabled=!expanded;
+ $("florence").checked=state.florence;
+ $("skipVersailles").checked=state.skipVersailles;
+ $("prague").checked=state.prague;$("prague").disabled=!expanded;
+ $("expandedControls").classList.toggle("hide",!expanded);
+ $("northDesc").textContent=NORTH[state.north].desc;
+ $("centralDesc").textContent=CENTRAL[state.central].desc+(!expanded?" Locked for this original ending.":"");
+ $("pragueDesc").textContent=expanded?(state.north==="zurich"?"Adds 1 day: Zürich sleeper, Prague daytime, evening to Munich; Munich day retained.":"Adds 2 days: Munich retained; Prague round trip with one overnight."):"Available in Expanded Italy & Greece, so the original endings stay intact.";
+ const plan=buildPlan(state),valid=!plan.errors.length;
+ $("budgetLabel").textContent=plan.used+" of "+plan.available+" flexible days allocated"+(plan.remaining>=0?" · "+plan.remaining+" remaining":" · "+(-plan.remaining)+" over");
+ $("budgetLabel").style.color=plan.remaining<0?"#a84431":"#25735b";
+ $("budgetFill").style.width=Math.min(100,Math.max(0,plan.used/Math.max(1,plan.available)*100))+"%";$("budgetFill").style.background=plan.remaining<0?"#a84431":"#46836f";
+ $("budgetHelp").textContent=(state.skipVersailles?"Four flexible days: Versailles traded for another stop.":"Three flexible days: Versailles retained.")+" Two full days each in Paris, Venice, Rome and Athens stay protected.";
+ $("planTitle").textContent=ENDINGS[state.ending].label;$("planDesc").textContent=NORTH[state.north].label+" · "+CENTRAL[state.central].label+(state.prague?" · Prague added":"")+(state.florence?" · Full Florence day":"")+(state.skipVersailles?" · Versailles traded for extra day":"");
+ const all=plan.days, full=x=>all.filter(r=>r.city===x&&r.kind==="Full day").length;
+ const m=[["22","European nights"],[""+full("Venice"),"Full Venice days"],[""+full("Rome"),"Full Rome days"],[""+full("Athens"),"Full Athens days"]];
+ $("metrics").innerHTML=m.map(([v,l])=>'<div><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join("");
+ $("notice").innerHTML=valid?'<div class="notice"><strong>Fits the fixed calendar.</strong> '+(expanded?(plan.remaining===0?'All flexible days allocated.':plan.remaining+' unallocated flexible day(s) remain in Athens.'):'June 11–13 stays reserved for your selected ending.')+' Transport is provisional; check date-specific schedules before booking.</div>':'<div class="notice warn"><strong>Does not fit without losing a protected day.</strong><ul>'+plan.errors.map(e=>'<li>'+esc(e)+'</li>').join("")+'</ul></div>';
+ $("export").disabled=!valid;$("print").disabled=!valid;
+ $("calendar").classList.toggle("hide",!valid);
+ const sleeps=[];for(const r of all){if(!["Home","Transatlantic flight","Overnight train"].includes(r.sleep)&&sleeps.at(-1)!==r.sleep)sleeps.push(r.sleep)}
+ $("route").innerHTML=valid?sleeps.map((v,i)=>(i?'<i>→</i>':'')+'<span>'+esc(v)+'</span>').join(""):'';
+ $("tbody").innerHTML=valid?all.map(r=>'<tr class="'+(r.kind==="Day trip"?"daytrip":"")+'"><td class="date">'+esc(prettyDate(r.date))+'<small>Day '+r.day+'</small></td><td><strong>'+esc(r.city)+'</strong><span class="sub">'+esc(r.country)+'</span><span class="mode">'+esc(r.kind)+'</span></td><td class="sleep"><span class="mobile-label">Sleep:</span>'+esc(r.sleep)+'</td><td><span class="mobile-label">Transport:</span>'+esc(r.transport)+(r.time?'<span class="sub" style="margin-top:4px">'+esc(r.time)+'</span>':'')+'</td><td>'+esc(r.notes)+(r.refs.length?'<div class="linkrow">'+r.refs.map(k=>'<a target="_blank" rel="noopener" title="'+esc(SOURCES[k][0])+'" href="'+esc(SOURCES[k][1])+'">'+esc(SOURCES[k][0].split(" | ")[0])+'</a>').join("")+'</div>':'')+'</td></tr>').join(""):'';
+ $("sources").innerHTML=Object.values(SOURCES).map(([title,url])=>'<li><a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(title)+'</a></li>').join("");
+}
+$("endingButtons").addEventListener("click",e=>{
+ let b=e.target.closest("button");if(!b||b.dataset.ending===state.ending)return;
+ const north=state.north, target=b.dataset.ending;
+ if(state.ending==="expanded")expandedCache={...state};
+ state=target==="expanded"?{...expandedCache,ending:target,north}:{...DEFAULT,ending:target,north};
+ $("preset").value="";sync();
+});
+for(const key of ["north","central","cinque","south","greece"]){$(key).addEventListener("change",()=>{state[key]=$(key).value;$("preset").value="";sync()})}
+$("skipVersailles").addEventListener("change",()=>{state.skipVersailles=$("skipVersailles").checked;$("preset").value="";sync()});
+$("florence").addEventListener("change",()=>{state.florence=$("florence").checked;$("preset").value="";sync()});
+$("prague").addEventListener("change",()=>{state.prague=$("prague").checked;$("preset").value="";sync()});
+$("preset").addEventListener("change",()=>{if($("preset").value==="")return;if(state.ending==="expanded")expandedCache={...state};state={...DEFAULT,...SCENARIOS[+$("preset").value][1]};sync()});
+document.querySelectorAll("[data-preset]").forEach(b=>b.addEventListener("click",()=>{const i=Number(b.dataset.preset);if(state.ending==="expanded")expandedCache={...state};state={...DEFAULT,...SCENARIOS[i][1]};$("preset").value=String(i);sync();$("planTitle").scrollIntoView({behavior:"smooth",block:"start"})}));
+$("reset").addEventListener("click",()=>{state={...DEFAULT};expandedCache={...preferredExpanded};$("preset").value="0";sync()});
+$("print").addEventListener("click",()=>window.print());
+$("export").addEventListener("click",()=>{
+ const p=buildPlan(state);if(p.errors.length)return;
+ const heads=["Date","Travel Day #","Country","City / route","Overnight","Hotel / hostel","Hotel link","Hotel cost USD","Transportation","Transportation time","Transport booking link","Transport cost USD","Activity cost USD","Hotel status","Transport status","Notes","Research reference"];
+ const rows=p.days.map(r=>[r.date,r.day,r.country,r.city,r.sleep,"","","",r.transport,r.time,"","","",["Home","Transatlantic flight","Overnight train"].includes(r.sleep)?"N/A":"Research",r.transport==="Local transit"?"N/A":"Research",r.notes,r.refs.map(k=>SOURCES[k][1]).join(" | ")]);
+ const csv=[heads,...rows].map(row=>row.map(v=>'"'+String(v??"").replaceAll('"','""')+'"').join(",")).join("\r\n");
+ const url=URL.createObjectURL(new Blob(["\ufeff",csv],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");a.href=url;a.download="Europe_2027_selected_itinerary.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+$("preset").value="0";sync();
+</script></body></html>
